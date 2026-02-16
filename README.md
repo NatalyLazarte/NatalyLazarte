@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Laura Lazarte 👋
 
-<!--
-**NatalyLazarte/NatalyLazarte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Systems Engineering student (9th semester)  
+💻 Interested in Web Development and Backend Development  
+📍 Bolivia  
 
-Here are some ideas to get you started:
+## Technologies
+- JavaScript
+- Python
+- MySQL
+- Git (basic)
+- Node.js (learning)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Working On
+Building small web applications to strengthen my backend skills.
+
+## Contact
+LinkedIn: (https://www.linkedin.com/in/laura-nataly-lazarte-gonzales-8b895332a/)
